@@ -1,0 +1,249 @@
+
+.education-section {
+  min-height: 100vh;
+  width: 100%;
+  padding: 110px 9%;
+  background: #d9f1ed;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+/* TOP HEADING */
+
+.education-top {
+  width: 100%;
+  max-width: 1150px;
+  margin: 0 auto 65px;
+}
+
+.education-eyebrow {
+  font-size: 10px;
+  letter-spacing: 3px;
+  color: #a77c70;
+  font-weight: 600;
+}
+
+.education-top h2 {
+  font-family: Georgia, serif;
+  color: #765044;
+  font-size: clamp(48px, 7vw, 85px);
+  line-height: 0.98;
+  font-weight: 500;
+  margin-top: 22px;
+  letter-spacing: -3px;
+}
+
+.education-top h2 em {
+  color: #d98e96;
+  font-weight: 400;
+}
+
+/* EDUCATION CARDS */
+
+.education-cards {
+  max-width: 1150px;
+  width: 100%;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: 1.2fr 1fr 1fr;
+  gap: 22px;
+  align-items: start;
+}
+
+.education-card {
+  position: relative;
+  min-height: 350px;
+  padding: 28px 25px;
+  overflow: hidden;
+  border: 1px solid rgba(118, 80, 68, 0.13);
+  box-shadow: 7px 9px 0 rgba(118, 80, 68, 0.07);
+  transition: transform 0.35s ease, box-shadow 0.35s ease;
+}
+
+.degree-card {
+  background: #fff5d5;
+  transform: rotate(-2deg);
+  margin-top: 25px;
+}
+
+.intermediate-card {
+  background: #f9dadd;
+  transform: rotate(2deg);
+  margin-top: 0;
+}
+
+.school-card {
+  background: #fffdf5;
+  transform: rotate(-1deg);
+  margin-top: 45px;
+}
+
+.education-card:hover {
+  transform: translateY(-9px) rotate(0deg);
+  box-shadow: 10px 15px 0 rgba(118, 80, 68, 0.1);
+}
+
+.education-card-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  color: #a77c70;
+}
+
+.education-card-header span {
+  font-size: 9px;
+  letter-spacing: 2px;
+}
+
+.education-year {
+  display: inline-block;
+  margin-top: 38px;
+  font-size: 11px;
+  letter-spacing: 1.5px;
+  color: #b77c82;
+}
+
+.education-card h3 {
+  font-family: Georgia, serif;
+  font-size: clamp(30px, 3vw, 43px);
+  color: #765044;
+  margin: 10px 0 8px;
+}
+
+.education-subtitle {
+  color: #b77c82;
+  font-size: 12px;
+  line-height: 1.6;
+  min-height: 38px;
+}
+
+.education-divider {
+  width: 45px;
+  height: 2px;
+  background: #d98e96;
+  margin: 23px 0;
+}
+
+.education-card h4 {
+  font-size: 14px;
+  color: #765044;
+  font-weight: 600;
+  line-height: 1.5;
+}
+
+.education-location {
+  font-size: 11px;
+  color: #92756c;
+  margin-top: 7px;
+}
+
+.education-result {
+  display: inline-block;
+  margin-top: 25px;
+  padding: 9px 12px;
+  background: rgba(255, 255, 255, 0.5);
+  color: #765044;
+  font-size: 9px;
+  letter-spacing: 1px;
+  font-weight: 600;
+}
+
+.education-card-number {
+  position: absolute;
+  bottom: -30px;
+  right: 10px;
+  font-family: Georgia, serif;
+  font-size: 110px;
+  font-weight: bold;
+  color: rgba(118, 80, 68, 0.055);
+  pointer-events: none;
+}
+
+.education-flower {
+  position: absolute;
+  right: 22px;
+  top: 50%;
+  color: #d98e96;
+  font-size: 22px;
+}
+
+/* BOTTOM */
+
+.education-bottom {
+  max-width: 1150px;
+  width: 100%;
+  margin: 75px auto 0;
+  padding-top: 20px;
+  border-top: 1px dashed #c4aaa0;
+  display: flex;
+  justify-content: space-between;
+  gap: 15px;
+  color: #a77c70;
+  font-size: 9px;
+  letter-spacing: 2px;
+}
+
+/* TABLET */
+
+@media (max-width: 950px) {
+  .education-cards {
+    grid-template-columns: 1fr 1fr;
+    gap: 25px;
+  }
+
+  .degree-card {
+    grid-column: span 2;
+    min-height: 300px;
+  }
+
+  .school-card {
+    margin-top: 0;
+  }
+
+  .intermediate-card {
+    margin-top: 15px;
+  }
+}
+
+/* MOBILE */
+
+@media (max-width: 600px) {
+  .education-section {
+    padding: 85px 7%;
+  }
+
+  .education-top {
+    margin-bottom: 45px;
+  }
+
+  .education-top h2 {
+    font-size: 54px;
+  }
+
+  .education-cards {
+    grid-template-columns: 1fr;
+    gap: 30px;
+  }
+
+  .degree-card {
+    grid-column: auto;
+  }
+
+  .education-card {
+    min-height: 320px;
+    margin-top: 0;
+    transform: rotate(0);
+  }
+
+  .education-card h3 {
+    font-size: 37px;
+  }
+
+  .education-bottom {
+    flex-direction: column;
+    line-height: 1.8;
+    margin-top: 50px;
+  }
+}
